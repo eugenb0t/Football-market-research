@@ -1,0 +1,20 @@
+{
+  "train_matches": 1450,
+  "validation_matches": 350,
+  "selected_l2": 0.001,
+  "point_in_time_audit": {
+    "feature": "synthetic_form_gap",
+    "rows": 350,
+    "valid_rows": 350,
+    "leaked_rows": 0,
+    "median_lead_hours": 12.0,
+    "min_lead_hours": 12.0
+  },
+  "bootstrap": {
+    "point_estimate": 0.0029313400971479053,
+    "ci_low": -0.0010393637218292368,
+    "ci_high": 0.00740790632493366,
+    "p_positive": 0.91
+  },
+  "scoreline_sanity_passed": true
+}
