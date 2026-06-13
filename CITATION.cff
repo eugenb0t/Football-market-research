@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "Football Market Research"
+message: "Если вы используете код или методологию проекта, укажите автора."
+type: software
+authors:
+  - family-names: "Kovrov"
+    given-names: "Evgeniy"
+version: 1.0.0
+date-released: 2026-06-13
+license: MIT
+abstract: >-
+  Leakage-controlled machine learning research pipeline for evaluating
+  football betting market efficiency across 187 experiments.
+
