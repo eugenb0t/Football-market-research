@@ -16,3 +16,8 @@ def test_bh_q_values_are_mapped_to_original_order() -> None:
 def test_edge_gate_requires_practical_effect() -> None:
     assert not passes_edge_gate(0.0005, 0.99, 0.01)
     assert passes_edge_gate(0.0021, 0.95, 0.01)
+
+
+def test_bh_rejects_invalid_probabilities() -> None:
+    with np.testing.assert_raises(ValueError):
+        benjamini_hochberg(np.array([0.2, 1.2]))

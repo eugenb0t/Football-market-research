@@ -3,7 +3,7 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 
-from football_market_research.demo import make_synthetic_matches
+from football_market_research.demo import make_synthetic_matches, run_demo
 from football_market_research.modeling import (
     blend_with_market,
     temperature_scale,
@@ -34,3 +34,10 @@ def test_validation_targets_do_not_change_predictions() -> None:
 def test_dates_are_chronological() -> None:
     frame = make_synthetic_matches(20)
     assert pd.to_datetime(frame["date"]).is_monotonic_increasing
+
+
+def test_public_demo_runs_end_to_end() -> None:
+    result = run_demo()
+    assert result["point_in_time_audit"]["leaked_rows"] == 0
+    assert result["scoreline_sanity_passed"]
+    assert result["validation_matches"] == 350

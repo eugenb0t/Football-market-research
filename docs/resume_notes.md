@@ -26,7 +26,7 @@ scoreline-модели и внешнюю репликацию.
 - Выявил предсказуемость величины ошибки рынка (`BH q=0.006`), но доказал,
   что она не дает направленного edge; внешний сезон также опроверг
   единственный значимый lower-league кандидат.
-- Упаковал проект как Python package с CLI, 13 unit-тестами, Ruff и GitHub
+- Упаковал проект как Python package с CLI, 17 unit-тестами, Ruff и GitHub
   Actions.
 
 ## Стек
@@ -83,4 +83,3 @@ leagues не являются автоматически менее эффект
 3. [`src/football_market_research/`](../src/football_market_research/)
 4. [`tests/`](../tests/)
 5. [`artifacts/experiment_registry.csv`](../artifacts/experiment_registry.csv)
-
